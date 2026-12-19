@@ -10,6 +10,6 @@
   "license": "MIT",
   "dependencies": {
     "hoek": "^5.0.4",
-    "node-sass": "^2.1.1"
+    "node-sass": "^9.0.0"
   }
 }
